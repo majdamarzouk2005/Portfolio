@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+    function afficherReponse() {
+      var liste = document.getElementById("question");
+      var zone = document.getElementById("reponse");
+      var reponses = [
+        "Veuillez choisir une question dans la liste",
+        "Cascading Style Sheets",
+        "HyperText Markup Language",
+        "JavaScript"
+      ];
+      zone.value = reponses[liste.selectedIndex];
+    }
+  </script>
+</head>
+<body>
+    <label for="question">Question:</label><br>
+  <select id="question" onchange="afficherReponse()">
+    <option>Aucune Question</option>
+    <option>Que signifie CSS?</option>
+    <option>Que signifie HTML?</option>
+    <option>Que signifie JS?</option>
+  </select><br>
+  <label for="reponse">Réponse :</label><br>
+  <textarea id="reponse" rows="10" cols="30" readonly>Veuillez choisir une question dans la liste</textarea>
+    
+</body>
+</html>

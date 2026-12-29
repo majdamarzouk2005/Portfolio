@@ -1,0 +1,219 @@
+body { margin: 0; 
+    font-family: Arial, sans-serif; 
+    background-color: #f2f5fa; 
+    color: #1c2434;
+    line-height: 1.6; 
+}
+a { color: #1553b8; }
+h1 { color: #0d2b5e; }
+header { overflow: hidden; 
+    
+    background-color: white; 
+    padding: 10px 30px;
+     box-shadow: 0px 2px 6px rgb(69, 60, 60);
+    }
+.logo { float: left; 
+    font-size: 22px; 
+    font-weight: bold; 
+    color: #1553b8; 
+    text-decoration: none;
+ }
+nav { float: right; }
+nav ul { list-style-type: none; 
+    margin: 0; 
+    padding: 0; }
+nav li { display: inline-block; }
+nav a { 
+    padding: 8px 10px; 
+    color: #0d2b5e; 
+    text-decoration: none; 
+     }
+nav a:hover { color: #1553b8; }
+nav a.actif { border-bottom: 3px solid #ffc83d; 
+    font-weight: bold; }
+
+main { max-width: 1000px; 
+    margin: auto; 
+    padding: 30px 20px; }
+/*footer*/
+footer { background-color: #0d2b5e; 
+    color: white; 
+    text-align: center; 
+    padding: 18px; 
+    margin-top: 30px; }
+footer a { color: #ffc83d; }
+footer p { margin: 0;
+    font-size: 14px; }
+footer .infos { list-style-type: none; 
+    margin: 0 0 10px; 
+    padding: 0; }
+footer .infos li { display: inline-block; 
+    margin: 0 15px; }
+/*accueil*/
+.bandeau {
+    background-color: #1553b8; 
+    color: white; 
+    border-radius: 12px; 
+    padding: 40px; 
+    margin-bottom: 30px; }
+.bandeau h1 { color: white; 
+    font-size: 40px; 
+    }
+.intro { font-size: 19px; }
+.photo { float: right; 
+    width: 210px; 
+    height: 210px; 
+    border-radius: 50%; 
+    border: 8px solid white; 
+     }
+
+/*boutons */
+input[type="button"], input[type="submit"], .lien-bouton {
+  display: inline-block;
+  padding: 10px 20px;
+  
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  background-color: #ffc83d;
+  color: #0d2b5e;
+}
+
+input[type="button"]:hover, input[type="submit"]:hover, .lien-bouton:hover {
+  background-color: #0d2b5e;
+  color: white;
+}
+
+
+/*contact*/
+.contact { overflow: hidden; 
+    background-color: white; 
+    border-radius: 14px; 
+    box-shadow: 0px 4px 14px silver; }
+.coordonnees { float: left; 
+    width: 28%; 
+    padding: 2%; 
+    background-color: #1553b8; 
+    color: white; }
+.coordonnees a { color: #ffc83d;  }
+.note { font-size: 14px; 
+    margin-top: 30px; }
+.contact form { float: right; 
+    width: 64%; 
+    padding: 2%; }
+
+
+/*formulaires*/
+label { display: block; 
+    margin-top: 12px; 
+    font-weight: bold; }
+input[type="text"], input[type="email"], textarea { 
+    width: 95%; 
+    padding: 8px 2%; 
+    border: 1px solid silver; 
+    border-radius: 6px; 
+    font-family: Arial, sans-serif; }
+
+input[type="submit"] { margin-top: 15px; }
+
+
+
+/* Tableau des compétences */
+table { width: 100%; 
+    background-color: white; }
+th, td { border-bottom: 1px solid #c9d6ee; 
+    padding: 12px 16px; 
+    text-align: left; }
+thead th { background-color: #1553b8; 
+    color: white; }
+tbody th { background-color: #eef3fc; 
+    width: 30%; 
+    color: #0d2b5e; }
+
+/*page passions*/
+.bloc { 
+    background-color: white; 
+    border-top: 5px solid #1553b8; 
+    border-radius: 8px; 
+    padding: 10px 22px 18px; 
+     }
+.grille .bloc { 
+    display: inline-block;
+    vertical-align: top; 
+    width: 44%; 
+    padding: 10px 2% 18px; 
+    margin: 0 0.5% 20px; }
+.etiquette { 
+    display: inline-block;
+    background-color: #dfe9fb; 
+    color: #0d2b5e; 
+    padding: 4px 12px; 
+    border-radius: 4px; 
+    margin: 3px; 
+    font-size: 14px; }
+
+
+
+/*temoignage*/
+.citation { background-color: #1553b8; 
+    color: white; 
+    border-radius: 12px; 
+    padding: 5px 30px; 
+    margin: 0 0 25px; 
+    font-size: 19px; 
+    font-style: italic; }
+.signature { text-align: right; 
+    font-weight: bold; 
+    color: #0d2b5e; }
+
+
+
+.cadre-diplome { 
+    height: 230px; 
+    margin-top: 15px; 
+    border: 2px dashed #9db8e6; 
+    border-radius: 8px; 
+    background-color: #f7f9fe; 
+    text-align: center; 
+    color: #5b6f94; }
+.cadre-diplome img {  
+    width: 100%; 
+    height: 100%; 
+    border-radius: 8px; }
+
+
+.chrono { border-left: 4px solid #1553b8; 
+    margin-left: 12px; 
+    padding-left: 30px; }
+.etape { background-color: white; 
+    border-left: 8px solid #ffc83d; 
+    border-radius: 10px; 
+    padding: 18px 24px; 
+    margin-bottom: 28px;/*ajoute de l'espace à l'extérieur, en dessous d'un élément, pour l'éloigner de ce qui le suit*/
+    box-shadow: 0px 2px 6px silver; }
+.etape h2 { margin: 8px 0; 
+    color: #0d2b5e; }
+.date {
+    background-color: #1553b8; 
+    color: white; 
+    padding: 3px 14px; 
+    border-radius: 20px; 
+    font-size: 14px; 
+    font-weight: bold; }
+.techno { display: inline-block;/*l'elemnt ne prend que la largeur de son contenu*/
+    background-color: #eef3fc; 
+    border-radius: 20px; 
+    padding: 4px 12px; 
+    margin: 4px; 
+    font-size: 14px; }
+.techno img { width: 20px; 
+    height: 20px; }
+
+/*quiz*/
+fieldset { background-color: white; 
+    border: 1px solid silver; 
+    border-radius: 8px; 
+    margin-bottom: 12px; }
+
+fieldset label { display: inline; 
+    font-weight: normal; }

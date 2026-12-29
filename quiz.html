@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="text/javascript" src="js/quiz.js"></script>
+
+    <title>quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">Majda Marzouk</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" >Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="matieres.html">Matières et TP</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html" class='actif'>Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <h1>Quiz : HTML, CSS et JavaScript</h1>
+    <p>Réponds aux 10 questions, puis clique sur le bouton pour voir ta note.</p>
+    <form>
+      <fieldset id="q1">
+        <legend>1. Que signifie HTML ?</legend>
+        <input type="radio" name="q1" id="r1"> HyperText Markup Language<br>
+        <input type="radio" name="q1"> High Tech Modern Language<br>
+        <input type="radio" name="q1"> HyperTool Multi Language<br>
+      </fieldset>
+      <fieldset id="q2">
+        <legend>2. Quelle balise sémantique sert au menu de navigation ?</legend>
+        <input type="radio" name="q2"> menu<br>
+        <input type="radio" name="q2" id="r2"> nav<br>
+        <input type="radio" name="q2"> links<br>
+      </fieldset>
+      <fieldset id="q3">
+        <legend>3. Quelle balise définit l'en-tête d'une page ?</legend>
+        <input type="radio" name="q3" id="r3"> header<br>
+        <input type="radio" name="q3"> top<br>
+        <input type="radio" name="q3"> entete<br>
+      </fieldset>
+      <fieldset id="q4">
+        <legend>4. Quelle propriété CSS change la couleur du texte ?</legend>
+        <input type="radio" name="q4"> font-color<br>
+        <input type="radio" name="q4"> text-color<br>
+        <input type="radio" name="q4" id="r4"> color<br>
+      </fieldset>
+      <fieldset id="q5">
+        <legend>5. Quelle balise insère une image ?</legend>
+        <input type="radio" name="q5"> image<br>
+        <input type="radio" name="q5" id="r5"> img<br>
+        <input type="radio" name="q5"> picture<br>
+      </fieldset>
+      <fieldset id="q6">
+        <legend>6. Quel mot-clé JavaScript déclare une variable ?</legend>
+        <input type="radio" name="q6" id="r6"> var<br>
+        <input type="radio" name="q6"> int<br>
+        <input type="radio" name="q6"> string<br>
+      </fieldset>
+      <fieldset id="q7">
+        <legend>7. Quelle méthode sélectionne un élément par son id ?</legend>
+        <input type="radio" name="q7" id="r7"> getElementById<br>
+        <input type="radio" name="q7"> findId<br>
+        <input type="radio" name="q7"> selectId<br>
+      </fieldset>
+      <fieldset id="q8">
+        <legend>8. Quelle règle CSS adapte le style à la taille de l'écran ?</legend>
+        <input type="radio" name="q8"> @import<br>
+        <input type="radio" name="q8" id="r8"> @media<br>
+        <input type="radio" name="q8"> @screen<br>
+      </fieldset>
+      <fieldset id="q9">
+        <legend>9. Quelle balise crée une liste à puces ?</legend>
+        <input type="radio" name="q9"> ol<br>
+        <input type="radio" name="q9"> list<br>
+        <input type="radio" name="q9" id="r9"> ul<br>
+      </fieldset>
+      <fieldset id="q10">
+        <legend>10. Quel langage rend une page web interactive ?</legend>
+        <input type="radio" name="q10"> CSS<br>
+        <input type="radio" name="q10" id="r10"> JavaScript<br>
+        <input type="radio" name="q10"> HTML<br>
+      </fieldset>
+      <input type="button" value="Valider mes réponses" onclick="corriger();">
+    </form>
+  </main>
+
+
+
+
+    <footer>
+    <ul class="infos">
+      <li>📧<a href="mailto:majdamarzouk2005@gmail.com">majdamarzouk2005@gmail.com</a></li>
+      <li>📞<a href="tel:+21625643226">+216 25 643 226</a></li>
+      <li>📍 Mahres, Sfax, Tunisie</li>
+    </ul>
+    <p>© 2026 Majda Marzouk  - IIT</p>
+  </footer>
+</body>
+</html>
